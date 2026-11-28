@@ -15,6 +15,6 @@ pip install -r requirements.txt
 uvicorn main:app --host 0.0.0.0 --port 8000
 ```
 ## 🚀 Live Demo & Quick Run
-* **Live Preview (Active Session):** [AI Argument Judge Web App](https://YOUR-LINK.trycloudflare.com) *(replace with your current `trycloudflare.com` URL before submission)*
+* **Live Preview (Active Session):** [AI Argument Judge Web App](https://YOUR-LINK.trycloudflare.com) *(https://red-surrounding-florence-indexes.trycloudflare.com)*
 * **Run in Google Colab (Zero Local Setup):** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dwadasimohana/AI-Argument-Judge)
 *
